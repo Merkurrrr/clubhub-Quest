@@ -14,18 +14,31 @@ Open `Assets/ClubHub/Scenes/DormRoom.unity` in the matching Unity Editor and ent
 
 On Linux, if OpenXR Project Validation prevents desktop Play Mode, disable the OpenXR provider temporarily in **Project Settings → XR Plug-in Management → Standalone**. Re-enable it for the Windows PCVR build. The ClubHub Desktop build menu excludes Standalone XR loaders for the build and restores the Editor's loader list afterward.
 
-| Action | Desktop | PCVR | Standalone Quest |
-| --- | --- | --- | --- |
-| Move | WASD | Left thumbstick | Left thumbstick by default. Change it in Settings |
-| Look | Mouse | Head tracking | Head tracking |
-| Turn | Mouse | Right thumbstick. Press T on the companion keyboard to switch snap and smooth turning | Turn your head or body |
-| Jump | Space | — | — |
-| Interact | E | Aim the right-hand ray and press trigger | Aim the right-hand ray and press trigger |
-| Grab | Left click | Hold right grip near a prop | Hold the right trigger near a prop |
-| Release / throw | Left click to release, right click to throw | Release right grip while moving the hand | Release the right trigger |
-| Teleport | — | Hold the left primary face button and use the right trigger while pointing at the floor | — |
-| Rooms, notes, settings | Esc | Left menu or secondary button, or Esc. Use the companion window's mouse and keyboard | Press Y or the left Menu button for Settings |
-| Sleep in bed | — | — | Press X near the bed |
+| Action | Desktop | PCVR |
+| --- | --- | --- |
+| Move | WASD | Left thumbstick |
+| Look | Mouse | Head tracking |
+| Turn | Mouse | Right thumbstick. Press T on the companion keyboard to switch snap and smooth turning |
+| Jump | Space | — |
+| Interact | E | Aim the right-hand ray and press trigger |
+| Grab | Left click | Hold right grip near a prop |
+| Release / throw | Left click to release, right click to throw | Release right grip while moving the hand |
+| Teleport | — | Hold the left primary face button and use the right trigger while pointing at the floor |
+| Rooms, notes, settings | Esc | Left menu or secondary button, or Esc. Use the companion window's mouse and keyboard |
+
+| Action | Standalone Quest | PhoneVR |
+| --- | --- | --- |
+| Move | Left thumbstick by default. Change it in Settings | Use Teleport |
+| Look | Head tracking | Phone motion |
+| Turn | Turn your head or body | Turn your phone |
+| Interact | Aim the right-hand ray and press trigger | Look at the target until the meter fills |
+| Grab | Hold the right trigger near a prop | Pinch near a prop with hand tracking enabled in the Web build |
+| Release / throw | Release the right trigger | Release the pinch in hand tracking mode |
+| Teleport | — | Select **Teleport** in the gaze menu, then look at a clear floor spot for three seconds |
+| Open menu | Press Y or the left Menu button | Select the floating menu in the game world |
+| Sleep in bed | Press X near the bed | — |
+
+See [Phone VR glasses](#phone-vr-glasses) for desktop-hosted setup and [Cloud-hosted Web build](#cloud-hosted-web-build) for browser play.
 
 ## Multiplayer
 
