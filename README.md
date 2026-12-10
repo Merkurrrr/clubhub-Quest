@@ -2,6 +2,12 @@
 
 ClubHub is a social multiplayer prototype built in Unity 6000.6.12f1. The source project is based on Unity's VR Multiplayer template. ClubHub uses its existing URP, Input System, OpenXR, Netcode for GameObjects, Unity Transport, Multiplayer Services, and Vivox packages. The original template scenes and prefabs are available under `Assets/Scenes` and `Assets/VRMPAssets`.
 
+## Standalone Quest
+
+The standalone Quest build runs directly on the headset. Build the APK with Unity’s standard Android target using Android 10 (API 29) minimum, IL2CPP, and ARM64. See [QUEST.md](QUEST.md) for the build command and headset controls.
+
+In the headset, press **Y** or the left controller’s **Menu** button to open **ClubHub Settings**. Use either thumbstick to select **Move**, then press the right trigger to switch between the left and right movement sticks. The game saves your choice on the headset. Movement follows the direction you face.
+
 ## Start in DormRoom
 
 Open `Assets/ClubHub/Scenes/DormRoom.unity` in the matching Unity Editor and enter Play Mode. DormRoom is the first scene in the ClubHub build. Try the duvet color interaction, toss the desk ball, then use the Club Center door. ClubCenter has reception, a lounge, basketball hoops, whiteboards, and portals to Practice, Lounge, and DormRoom. Duvet finishes and whiteboard notes save on the current device.
